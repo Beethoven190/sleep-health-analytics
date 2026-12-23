@@ -1,0 +1,12 @@
+# Raw and processed data
+*.csv
+
+# Generated tables and trained models
+outputs/tables/
+outputs/models/
+
+# Local files
+*.log
+__pycache__/
+.venv/
+venv/
